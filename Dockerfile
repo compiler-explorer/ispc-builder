@@ -34,8 +34,8 @@ RUN apt update -y -q && apt upgrade -y -q && apt update -y -q && \
 
 WORKDIR /root
 
-RUN curl -sL https://github.com/Kitware/CMake/releases/download/v3.23.5/cmake-3.23.5-Linux-x86_64.tar.gz | tar xzvf -
-RUN ln -s /root/cmake-3.23.5-linux-x86_64/bin/cmake /bin/cmake
+RUN curl -sL https://github.com/Kitware/CMake/releases/download/v3.31.12/cmake-3.31.12-linux-x86_64.tar.gz | tar xzvf -
+RUN ln -s /root/cmake-3.31.12-linux-x86_64/bin/cmake /bin/cmake
 
 RUN mkdir -p /root
 COPY build /root/
